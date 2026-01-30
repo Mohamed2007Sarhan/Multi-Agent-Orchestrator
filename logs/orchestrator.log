@@ -1,0 +1,2 @@
+HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 404 Not Found"

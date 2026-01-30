@@ -1,0 +1,25 @@
+{
+  "providers": [
+    {
+      "name": "openai",
+      "enabled": true,
+      "model": "gpt-4o-mini",
+      "base_url": "https://api.openai.com/v1",
+      "preferred_for": ["coder"]
+    },
+    {
+      "name": "ollama",
+      "enabled": true,
+      "base_url": "http://localhost:11434",
+      "model": "llama3.2",
+      "preferred_for": ["automation", "verifier"]
+    },
+    {
+      "name": "anthropic",
+      "enabled": false,
+      "model": "claude-3-haiku-20240307",
+      "preferred_for": ["orchestrator"]
+    }
+  ],
+  "_comment": "Set API keys in .env: OPENAI_API_KEY, ANTHROPIC_API_KEY. OLLAMA needs no key."
+}

@@ -1,0 +1,30 @@
+# Multi-Agent AI Orchestrator - Dependencies
+# Python 3.10+ required
+
+# AI / LLM integrations
+openai>=1.12.0
+httpx>=0.27.0
+anthropic>=0.18.0
+
+# Persistence
+aiosqlite>=0.19.0
+
+# Automation (optional - install separately if needed)
+pyautogui>=0.9.54
+pygetwindow>=0.0.9
+pyperclip>=1.8.2
+
+# Security & validation
+pydantic>=2.6.0
+python-dotenv>=1.0.0
+
+# Logging & async
+structlog>=24.1.0
+tenacity>=8.2.0
+
+# CLI
+click>=8.1.0
+
+# GUI: sleek floating window (optional; falls back to tkinter if not installed)
+customtkinter>=5.2.0
+Pillow>=10.0.0
